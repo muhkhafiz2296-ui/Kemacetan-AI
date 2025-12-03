@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Prediksi Kemacetan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>AI Prediksi Kemacetan</h1>
+      <p>Masukkan lokasi dan waktu untuk melihat prediksi tingkat kemacetan.</p>
+    </header>
+
+    <main>
+      <form id="traffic-form">
+        <div class="form-group">
+            <label for="road">Pilih Ruas Jalan di Makassar</label>
+            <select id="road" required>
+            <option value="">-- Pilih Jalan --</option>
+            <option value="AP_PETTARANI">Jl. A.P. Pettarani</option>
+            <option value="URIP_SUMOHARJO">Jl. Urip Sumoharjo</option>
+            <option value="PERINTIS_KEMERDEKAAN">Jl. Perintis Kemerdekaan</option>
+            <option value="HERTASNING">Jl. Hertasning</option>
+            <option value="METRO_TANJUNG_BUNGA">Jl. Metro Tanjung Bunga</option>
+            <option value="VETERAN">Jl. Veteran</option>
+            <option value="PENGAYOMAN">Jl. Pengayoman</option>
+        </select>
+        </div>
+
+
+        <div class="form-group">
+          <label for="datetime">Tanggal & Waktu</label>
+          <input type="datetime-local" id="datetime" required />
+        </div>
+
+        <div class="form-group">
+          <label for="weather">Cuaca</label>
+          <select id="weather">
+            <option value="clear">Cerah</option>
+            <option value="cloudy">Berawan</option>
+            <option value="rain">Hujan</option>
+            <option value="heavy_rain">Hujan Lebat</option>
+          </select>
+        </div>
+
+        <button type="submit">Prediksi Kemacetan</button>
+      </form>
+
+      <section id="result" class="result hidden">
+        <h2>Hasil Prediksi</h2>
+        <p id="result-label" class="result-label"></p>
+        <p id="result-detail" class="result-detail"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ menggunakan JavaScript & GitHub Pages</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
